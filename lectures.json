@@ -1,0 +1,21 @@
+{
+  "subjects": [
+    {
+      "id": "REPLACE_WITH_SUBJECT_ID_1",
+      "name": "اسم المادة الأولى",
+      "academicYearId": "REPLACE_WITH_YEAR_ID",
+      "lectures": [
+        {
+          "title": "المحاضرة 1 - PDF",
+          "note": "ملخص أو ملاحظة مختصرة للمحاضرة",
+          "pdfUrl": "https://example.com/lectures/lecture-1.pdf"
+        },
+        {
+          "title": "المحاضرة 2 - PDF",
+          "note": "ملخص أو ملاحظة مختصرة للمحاضرة",
+          "pdfUrl": "https://example.com/lectures/lecture-2.pdf"
+        }
+      ]
+    }
+  ]
+}
